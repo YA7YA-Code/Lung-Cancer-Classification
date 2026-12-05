@@ -1,0 +1,3 @@
+Model,Predicted Class,Confidence (%),Inference Time (ms),Adenocarcinoma (%),Normal (%),Squamous Cell Carcinoma (%)
+ResNet50,Squamous Cell Carcinoma,94.0552830696106,93.93569998792373,5.944721773266792,1.64735265428817e-06,94.0552830696106
+GoogLeNet,Squamous Cell Carcinoma,99.9157190322876,57.2569000069052,0.08428246364928782,1.4999571584795035e-07,99.9157190322876

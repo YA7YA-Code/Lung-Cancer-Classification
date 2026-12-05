@@ -1,0 +1,36 @@
+# Dataset
+Dataset/
+dataset/
+data/
+datasets/
+
+# Virtual Environment
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Trained Models
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Temporary Files
+.DS_Store
+Thumbs.db
+
+# Project Folders
+Duplicate Images/
+Extracted Features/
+Saved Models/
+Split Dataset/
+
+# SVM Models
+*.pkl
+*.joblib

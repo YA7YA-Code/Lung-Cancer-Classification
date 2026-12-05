@@ -1,0 +1,59 @@
+LUNG CANCER AI
+COMPARATIVE ANALYSIS REPORT
+============================================================
+Image: lungscc53.jpeg
+
+Model: ResNet50 + FC
+Prediction: Squamous Cell Carcinoma
+Estimated Probability: 99.96%
+Inference Time: 12.27 ms
+Test Accuracy: 95.82%
+
+Class Probabilities:
+ACA: 0.04%
+Normal: 0.00%
+SCC: 99.96%
+------------------------------------------------------------
+
+Model: ResNet50 + SVM
+Prediction: Squamous Cell Carcinoma
+Estimated Probability: 100.00%
+Inference Time: 25.71 ms
+Test Accuracy: 94.52%
+
+Class Probabilities:
+ACA: 0.00%
+Normal: 0.00%
+SCC: 100.00%
+------------------------------------------------------------
+
+Model: GoogLeNet + FC
+Prediction: Squamous Cell Carcinoma
+Estimated Probability: 99.91%
+Inference Time: 11.98 ms
+Test Accuracy: 96.19%
+
+Class Probabilities:
+ACA: 0.09%
+Normal: 0.00%
+SCC: 99.91%
+------------------------------------------------------------
+
+Model: GoogLeNet + SVM
+Prediction: Squamous Cell Carcinoma
+Estimated Probability: 100.00%
+Inference Time: 16.13 ms
+Test Accuracy: 97.45%
+
+Class Probabilities:
+ACA: 0.00%
+Normal: 0.00%
+SCC: 100.00%
+------------------------------------------------------------
+
+Model Agreement: 4/4 - All models agree
+
+Grad-CAM explains FC predictions only.
+Probabilities are model estimates.
+Academic research only.
+Not for clinical diagnosis.

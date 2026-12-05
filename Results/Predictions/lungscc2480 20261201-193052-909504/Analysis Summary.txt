@@ -1,0 +1,17 @@
+Lung Cancer AI
+============================
+
+Image: lungscc2480.jpeg
+
+Model: ResNet50
+Prediction: Squamous Cell Carcinoma
+Confidence: 94.06%
+
+Model: GoogLeNet
+Prediction: Squamous Cell Carcinoma
+Confidence: 99.92%
+
+Models Agreement: Agree
+
+Academic Research Only
+Not for Clinical Diagnosis
